@@ -37,3 +37,14 @@ Benefits of This Approach
 
 This method enhances the usability of JSON files on GitHub, making it easier for users to manage and update configuration files or data structures directly through a web interface.
 ```
+
+### Q2
+
+Can JSON file(s) acting as database?
+
+### A2
+
+Yes.
+
+Here is JSON database modeling guide: https://jsonic.io/guides/json-data-modeling
+
